@@ -1,0 +1,15 @@
+- `greeting`: Saudação
+- `about`: Informações sobre o PIPE
+- `objectives`: Objetivos do PIPE
+- `phases`: As etapas do PIPE
+- `must-have-a-company`: Se é necessário ter empresa constituída
+- `what-is-a-company`: Qual o conceito de empresa para o PIPE
+- `phase-1`: Informações sobre a Fase 1
+- `phase-2`: Informações sobre a Fase 2
+- `indirect-phase-2`: Informações sobre a Fase 2 indireta
+- `direct-phase-2`: Informações sobre a Fase 2 direta
+- `pipe-invest`: Informações sobre PIPE Invest
+- `phase-3`: Informações sobre a Fase 3
+- `dates`: Data de submissão
+- `definitions`: Quais as definições
+- `constraints`: Quais as restrições
